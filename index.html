@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Why AI Matters — Simple</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    body{font-family:system-ui,Segoe UI,Roboto,Arial;max-width:700px;margin:40px auto;padding:0 16px;color:#111}
+    header{margin-bottom:18px}
+    h1{margin:0 0 6px}
+    p{margin:6px 0 16px;color:#444}
+    ul{line-height:1.6}
+    button{padding:8px 12px;border-radius:6px;border:1px solid #888;background:#f0f0f0;cursor:pointer}
+    #fact{margin-top:12px;color:#222;font-weight:600}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Why Artificial Intelligence Matters</h1>
+    <p>Short, clear examples of how AI helps people and organizations.</p>
+  </header>
+
+  <section>
+    <h2>Top benefits</h2>
+    <ul>
+      <li>Automates repetitive tasks → saves time</li>
+      <li>Finds patterns in data → better decisions</li>
+      <li>Improves accessibility (speech/text tools)</li>
+      <li>Speeds up research & discovery</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Quick demo</h2>
+    <p>Click to see a short AI-related fact:</p>
+    <button id="showBtn">Show fact</button>
+    <div id="fact" aria-live="polite"></div>
+  </section>
+
+  <script>
+    const facts = [
+      "AI can analyze thousands of medical images in seconds to help detect disease earlier.",
+      "Recommendation systems (AI) help people discover products, music, and videos they like.",
+      "AI-powered accessibility tools convert speech-to-text and text-to-speech for many users."
+    ];
+    document.getElementById('showBtn').addEventListener('click', () => {
+      const f = facts[Math.floor(Math.random() * facts.length)];
+      document.getElementById('fact').textContent = f;
+    });
+  </script>
+</body>
+</html>
